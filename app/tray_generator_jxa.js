@@ -59,8 +59,8 @@ function showInputWindow(state, families) {
   }
 
   var alert = $.NSAlert.alloc.init;
-  alert.messageText = "Tray Letter STL Generator";
-  alert.informativeText = "Text, font, dimensions (mm), and output folder.";
+  alert.messageText = "createLettertray";
+  alert.informativeText = "Configure text, font, dimensions (mm), and output folder.";
   alert.addButtonWithTitle("Generate");
   alert.addButtonWithTitle("Choose Output Folder...");
   alert.addButtonWithTitle("Cancel");

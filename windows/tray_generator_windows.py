@@ -102,7 +102,7 @@ def find_openscad() -> str | None:
 class App:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        root.title("Tray STL Generator (Windows)")
+        root.title("createLettertray (Windows)")
         root.geometry("640x360")
         root.minsize(640, 360)
 
@@ -120,7 +120,7 @@ class App:
         frame = ttk.Frame(self.root)
         frame.pack(fill="both", expand=True, padx=12, pady=12)
 
-        ttk.Label(frame, text="Tray Letter STL Generator", font=("Segoe UI", 14, "bold")).grid(
+        ttk.Label(frame, text="createLettertray", font=("Segoe UI", 14, "bold")).grid(
             row=0, column=0, columnspan=3, sticky="w", pady=(0, 10)
         )
 

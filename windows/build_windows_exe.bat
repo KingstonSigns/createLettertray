@@ -12,8 +12,8 @@ if errorlevel 1 (
 py -m pip install --upgrade pip
 py -m pip install pyinstaller
 
-py -m PyInstaller --noconfirm --clean --onefile --windowed --name TraySTLGenerator tray_generator_windows.py
+py -m PyInstaller --noconfirm --clean --onefile --windowed --name createLettertray tray_generator_windows.py
 
 echo.
 echo Build complete.
-echo EXE: %~dp0dist\TraySTLGenerator.exe
+echo EXE: %~dp0dist\createLettertray.exe

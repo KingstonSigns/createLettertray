@@ -1,4 +1,4 @@
-Tray STL Generator for Windows (.exe build)
+createLettertray for Windows (.exe build)
 
 Files:
 - tray_generator_windows.py
@@ -8,7 +8,7 @@ Build on a Windows machine:
 1. Install Python 3 (from python.org).
 2. Double-click build_windows_exe.bat
 3. The executable will be created at:
-   windows\dist\TraySTLGenerator.exe
+   windows\dist\createLettertray.exe
 
 Runtime requirements for end users:
 - OpenSCAD installed (default paths are auto-detected), or set OPENSCAD_BIN env var.

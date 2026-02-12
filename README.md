@@ -24,13 +24,13 @@ Build the app bundle from source:
 
 ```bash
 cd app
-osacompile -l JavaScript -o "Tray STL Generator.app" "tray_generator_jxa.js"
+osacompile -l JavaScript -o "createLettertray.app" "tray_generator_jxa.js"
 ```
 
 Run the app:
 
 ```bash
-open "app/Tray STL Generator.app"
+open "app/createLettertray.app"
 ```
 
 The generated STL is saved as `<input_text>_tray.stl` in the folder selected in the app.
@@ -42,8 +42,8 @@ After building the `.app`, create a distributable DMG:
 ```bash
 mkdir -p /tmp/createlettertray_pkg
 rm -rf /tmp/createlettertray_pkg/*
-cp -R "app/Tray STL Generator.app" /tmp/createlettertray_pkg/
-hdiutil create -volname "Tray STL Generator" -srcfolder /tmp/createlettertray_pkg -ov -format UDZO "app/Tray-STL-Generator-Standalone.dmg"
+cp -R "app/createLettertray.app" /tmp/createlettertray_pkg/
+hdiutil create -volname "createLettertray" -srcfolder /tmp/createlettertray_pkg -ov -format UDZO "app/createLettertray.dmg"
 ```
 
 ## Windows EXE Build (From Source)
@@ -54,7 +54,7 @@ On a Windows machine, run:
 
 This builds:
 
-- `windows\\dist\\TraySTLGenerator.exe`
+- `windows\\dist\\createLettertray.exe`
 
 ## Geometry Defaults
 
