@@ -1,12 +1,8 @@
 # createLettertray
 
-`createLettertray` is a Kingston Signs / Kingston Automation tool for generating CNC-ready tray letter STL files from text.
+`createLettertray` is a Kingston Signs tool for generating CNC-ready tray letter STL files from text.
 
-The app workflow supports text entry, system font selection, letter height (mm), side wall height (mm), wall thickness (mm), output-folder selection, and one-click STL generation through OpenSCAD.
-
-## Product
-
-`createLettertray` is a Kingston Signs / Kingston Automation product for fast, repeatable tray-letter STL generation in signage workflows.
+The app workflow supports text entry, system font selection, letter height (mm), side wall height (mm), wall thickness (mm), output-folder selection, and one-click STL generation through OpenSCAD CLI.
 
 ## Repository Structure
 
@@ -20,7 +16,7 @@ This public repository is source-only. The key files are:
 
 ## Requirements
 
-OpenSCAD must be installed on the target machine. Python 3 is only required when building the Windows EXE from source.
+OpenSCAD must be installed on the target machine. Python 3 is only required when building the Windows .EXE from source.
 
 ## macOS Build And Run (From Source)
 
